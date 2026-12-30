@@ -45,3 +45,22 @@ flowchart LR
 - [Installation](docs/install.md) · [API](docs/api_reference.md) · [Structure](docs/Structure.md) · [Feuille de route](docs/ROADMAP.md)
 
 ![Déploiement](assets/deploy.svg)
+
+## 🔗 Écosystème SiteWebPerso
+
+Les trois projets travaillent ensemble :
+
+```mermaid
+flowchart LR
+    S[✨ SiteWebPerso<br/>site vitrine] --> C[🧩 SiteWebPerso-Client<br/>client]
+    C --> API[🖥️ SiteWebPerso-Server<br/>API & sauvegardes]
+    S --> API
+```
+
+| Projet | Rôle | Dépôt |
+| --- | --- | --- |
+| ✨ SiteWebPerso | Site vitrine moderne | [teremuhamblin/SiteWebPerso](https://github.com/teremuhamblin/SiteWebPerso) |
+| 🧩 SiteWebPerso-Client | Client officiel (dépendance) | [teremuhamblin/SiteWebPerso-Client](https://github.com/teremuhamblin/SiteWebPerso-Client) |
+| 🖥️ SiteWebPerso-Server | Stockage, API, sauvegardes | [teremuhamblin/SiteWebPerso-Server](https://github.com/teremuhamblin/SiteWebPerso-Server) |
+
+📖 Architecture commune : [docs/ECOSYSTEME.md](docs/ECOSYSTEME.md)
