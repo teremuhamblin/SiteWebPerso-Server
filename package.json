@@ -1,0 +1,11 @@
+{
+  "name": "sitewebperso-server",
+  "version": "1.0.0",
+  "description": "Serveur de stockage, API et sauvegardes pour SiteWebPerso",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node server/api/status.js",
+    "check": "for f in server/api/*.js; do node --check $f; done"
+  }
+}
