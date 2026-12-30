@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: CI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Vérifier la syntaxe JavaScript (server/api)
+        run: |
+          for f in server/api/*.js; do
+            echo "node --check $f"
+            node --check "$f"
+          done
+      - name: Vérifier les fichiers requis
+        run: |
+          for f in README.md CHANGELOG.md package.json assets/banner.svg; do
+            if [ ! -f "$f" ]; then
+              echo "Fichier manquant : $f"
+              exit 1
+            fi
+            echo "OK : $f"
+          done
