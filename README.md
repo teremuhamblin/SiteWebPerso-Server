@@ -8,8 +8,9 @@
 
 [![Version](https://img.shields.io/badge/version-1.0.0-2563eb?style=for-the-badge)](https://github.com/teremuhamblin/SiteWebPerso-Server/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/SiteWebPerso-Server/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/SiteWebPerso-Server/actions/workflows/ci.yml)
+
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](#)
-[![Licence](https://img.shields.io/badge/licence-MIT-green?style=for-the-badge)](LICENSE)
+[![Licence](https://img.shields.io/badge/licence-MIT-339933?style=for-the-badge)](LICENSE)
 
 </div>
 
